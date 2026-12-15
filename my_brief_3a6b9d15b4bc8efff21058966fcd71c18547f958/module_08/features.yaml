@@ -1,0 +1,73 @@
+- tech_note: >-
+    comment: Simple content upload, ensure image handling.; advice: Validate
+    text length, store metadata.; risk: Large images may exceed storage limits.
+  feature: feature_01
+  value_why: Cuts hours of solo struggle, immediate help request.
+  i_want: >-
+    I want to post my statistics exercise with a photo and one line on where I
+    am stuck
+  effort_why: matches offer with request, core marketplace functionality
+  as_a: Second-year business student who works 15 hours a week in a café
+  so_that: >-
+    Lina asks for help within five minutes of getting stuck, instead of losing
+    three hours alone, so that she finishes her exercises before the deadline
+  effort: 8
+  headline: Post Exercise Request
+  business_value: 75
+- tech_note: >-
+    comment: AI parsing requires OCR and NLP accuracy.; advice: Train model on
+    course-specific terminology.; risk: Misinterpretation could match wrong
+    buddies.
+  effort: 0
+  value_why: Automates matching, delivers same‑evening help, avoids week‑long wait.
+  headline: AI Buddy Suggestion
+  as_a: Second-year business student who works 15 hours a week in a café
+  business_value: 80
+  so_that: >-
+    Lina meets a buddy who passed her course last term the same evening, instead
+    of waiting a week for office hours, so that she understands the concept she
+    is missing
+  i_want: >-
+    🤖 The AI reads my exercise, finds the concept I am stuck on, and suggests
+    buddies who passed that course and are free tonight
+- tech_note: >-
+    comment: Selection UI must be responsive.; advice: Implement acceptance
+    timeout to avoid stale offers.; suggestion: Show buddy profile and
+    availability details.
+  effort: 0
+  value_why: Ensures consent, safety, increasing successful session likelihood.
+  headline: Select Buddy Session
+  as_a: Second-year business student who works 15 hours a week in a café
+  business_value: 68
+  so_that: >-
+    Lina chooses who helps her and the buddy agrees to the time, so that she
+    feels safe asking and the session actually happens
+  i_want: >-
+    👤 I pick my buddy from the suggestions, and the buddy accepts or declines
+    the session
+- tech_note: >-
+    comment: Quiz generation needs concept mapping.; advice: Provide immediate
+    feedback for learning reinforcement.; suggestion: Limit quiz to five
+    questions for brevity.
+  effort: 0
+  value_why: Reinforces concept instantly, boosting confidence for upcoming exams.
+  headline: Practice Quiz
+  as_a: Second-year business student who works 15 hours a week in a café
+  business_value: 55
+  so_that: >-
+    Lina solves the next exercise of the same kind on her own, so that she walks
+    into the exam able to pass with a grade to be proud of
+  i_want: I want a short practice quiz on the same concept right after the session
+- tech_note: >-
+    comment: Rating system influences future matching.; advice: Allow optional
+    textual feedback for nuance.; risk: Low ratings may discourage helpers
+    without context.
+  effort: 0
+  value_why: Collects feedback, improves future matches and platform quality.
+  headline: Rate Buddy Feedback
+  as_a: Second-year business student who works 15 hours a week in a café
+  business_value: 50
+  so_that: >-
+    Lina rates her session, so that the next match is better for her and for the
+    next student who gets stuck
+  i_want: I want to rate my buddy and say if the explanation helped
